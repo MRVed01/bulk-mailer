@@ -1,0 +1,2 @@
+# One email address per line to exclude from sending
+unsubscribed@example.com

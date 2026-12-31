@@ -1,0 +1,9 @@
+Hi {{name}},
+
+Thanks for connecting with us at {{company}}. This is a quick update from our team.
+
+Best,
+Your Name
+
+---
+If you'd prefer not to receive these emails, reply with "unsubscribe".
